@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   Custom Theme Layer for Vibrance
+================================= */
+@layer utilities {
+  /* Dark and Light Theme Utilities */
+  .bg-vibrance-dark {
+    background-color: theme('colors.dark-base'); /* Pull from Tailwind config */
+  }
+  .text-vibrance-light {
+    color: theme('colors.light-text');
+  }
+}
+
+/* ===============================
+   Global Styles
+================================= */
+body {
+  @apply font-sans;
+  background-color: theme('colors.dark-base');
+  color: theme('colors.light-text');
+  font-family: 'Poppins', sans-serif;
+}
